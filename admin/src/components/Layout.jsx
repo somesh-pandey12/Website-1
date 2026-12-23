@@ -27,7 +27,7 @@ const Layout = () => {
   return (
     <div className="shell">
       <aside className="sidebar">
-        <div className="brand">foodverse<span>ADMIN</span></div>
+        <div className="brand">foodjunction<span>ADMIN</span></div>
         <nav>
           {links.map((l) => (
             <NavLink key={l.to} to={l.to} end className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>

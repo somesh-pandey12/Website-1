@@ -4,7 +4,7 @@ import { StoreContext } from "../../context/StoreContext";
 
 const GREETING = {
   role: "assistant",
-  content: "Hi! I'm Arohi 👋 Your FoodVerse assistant. I can suggest dishes, track your order and answer payment questions."
+  content: "Hi! I'm Arohi 👋 Your FoodJunction assistant. I can suggest dishes, track your order and answer payment questions."
 };
 
 const QUICK_REPLIES = ["Where is my order?", "Suggest something veg", "How do refunds work?", "Mujhe kuch spicy chahiye"];

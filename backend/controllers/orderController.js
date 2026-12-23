@@ -38,7 +38,7 @@ const finalizeOrder = async (order) => {
     sendMail({
         to: order.address.email,
         subject: `Order #${shortId(order)} confirmed 🍔`,
-        html: `<h2>Thanks for ordering with FoodVerse!</h2>
+        html: `<h2>Thanks for ordering with FoodJunction!</h2>
                <p>Your order <b>#${shortId(order)}</b> of <b>₹${order.amount}</b> is confirmed.</p>
                <p>Payment: ${order.paymentMethod === "COD" ? "Cash on delivery" : "Paid online"}</p>`
     });

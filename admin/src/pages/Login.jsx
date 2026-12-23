@@ -28,7 +28,7 @@ const Login = () => {
   return (
     <div className="center-screen login-bg">
       <form className="card login-card" onSubmit={submit}>
-        <div className="brand dark">foodverse<span>ADMIN</span></div>
+        <div className="brand dark">foodjunction<span>ADMIN</span></div>
         <h2>Sign in to your dashboard</h2>
         <p className="muted">Restricted area. Authorized staff only.</p>
 

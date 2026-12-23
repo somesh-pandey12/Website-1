@@ -24,11 +24,11 @@ const Navbar = () => {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-gray-100 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-4 border-accent bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <div className="flex items-center gap-8">
-          <Link to="/" className="text-2xl font-extrabold italic tracking-tight text-brand">
-            foodverse
+          <Link to="/" className="font-display text-2xl font-extrabold tracking-tight text-brand">
+            Food<span className="ml-0.5 rounded-md bg-accent px-1.5 text-ink">Junction</span>
           </Link>
           <nav className="hidden items-center gap-6 sm:flex">
             <NavLink to="/" end className={linkClass}>Home</NavLink>

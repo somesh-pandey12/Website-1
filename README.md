@@ -1,9 +1,9 @@
-# 🍔 FoodVerse – Food Delivery App (MERN)
+# 🍔 FoodJunction – Food Delivery App (MERN)
 
 Customer app + Admin panel + REST API, with live order updates (Socket.io), Razorpay payments and an AI assistant (Arohi).
 
 ```
-FoodVerse/
+FoodJunction/
 ├── backend/    Node + Express + MongoDB API        (port 8000)
 ├── frontend/   Customer app  (React + Tailwind)    (port 5173)
 └── admin/      Admin panel   (React)               (port 5174)

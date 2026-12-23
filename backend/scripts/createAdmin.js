@@ -5,7 +5,7 @@ import userModel from "../models/userModel.js";
 
 // Run once:  npm run create-admin
 // Credentials come from ADMIN_EMAIL / ADMIN_PASSWORD in your .env
-const { ADMIN_NAME = "FoodVerse Admin", ADMIN_EMAIL, ADMIN_PASSWORD, MONGODB_URI } = process.env;
+const { ADMIN_NAME = "FoodJunction Admin", ADMIN_EMAIL, ADMIN_PASSWORD, MONGODB_URI } = process.env;
 
 if (!ADMIN_EMAIL || !ADMIN_PASSWORD) {
     console.error("❌ Set ADMIN_EMAIL and ADMIN_PASSWORD in .env first");

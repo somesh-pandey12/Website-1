@@ -133,8 +133,8 @@ const Login = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
 
         <div className="absolute bottom-12 left-12 right-12 text-white">
-          <p className="text-5xl font-extrabold italic">
-            foodverse
+          <p className="text-5xl font-display font-extrabold">
+            FoodJunction
           </p>
 
           <p className="mt-3 text-2xl font-semibold">
@@ -151,8 +151,8 @@ const Login = () => {
       <div className="flex items-center justify-center px-6 py-12">
         <div className="w-full max-w-md">
 
-          <p className="mb-8 text-4xl font-extrabold italic text-brand lg:hidden">
-            foodverse
+          <p className="mb-8 text-4xl font-display font-extrabold text-brand lg:hidden">
+            FoodJunction
           </p>
 
           <h1 className="text-3xl font-bold">
@@ -286,7 +286,7 @@ const Login = () => {
           {/* Switch Login and Signup */}
           <p className="mt-8 text-center text-sm text-gray-500">
             {mode === "login"
-              ? "New to FoodVerse?"
+              ? "New to FoodJunction?"
               : "Already have an account?"}{" "}
 
             <button

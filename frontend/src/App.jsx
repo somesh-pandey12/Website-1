@@ -21,7 +21,7 @@ const ProtectedLayout = () => {
   const location = useLocation();
 
   if (authLoading) {
-    return <div className="grid min-h-screen place-items-center text-gray-400">Loading FoodVerse…</div>;
+    return <div className="grid min-h-screen place-items-center text-gray-400">Loading FoodJunction…</div>;
   }
   if (!token) return <Navigate to="/login" state={{ from: location.pathname }} replace />;
 

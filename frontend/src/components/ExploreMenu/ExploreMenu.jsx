@@ -13,7 +13,7 @@ const CATEGORIES = [
 
 const ExploreMenu = ({ category, setCategory }) => (
   <section id="explore-menu">
-    <h2 className="mb-4 text-xl font-bold">What's on your mind?</h2>
+    <h2 className="mb-4 text-xl font-bold">Pick your lane</h2>
     <div className="no-scrollbar flex gap-5 overflow-x-auto pb-2">
       {CATEGORIES.map((c) => {
         const active = category === c.name;
@@ -26,7 +26,7 @@ const ExploreMenu = ({ category, setCategory }) => (
             <img
               src={c.image}
               alt={c.name}
-              className={`h-20 w-20 rounded-full object-cover transition ${active ? "ring-4 ring-brand" : "ring-1 ring-gray-200 hover:scale-105"}`}
+              className={`h-24 w-20 rounded-t-full rounded-b-xl object-cover transition ${active ? "ring-4 ring-accent" : "ring-1 ring-gray-200 hover:scale-105"}`}
             />
             <span className={`text-sm font-medium ${active ? "text-brand" : "text-gray-600"}`}>{c.name}</span>
           </button>

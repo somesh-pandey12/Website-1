@@ -46,10 +46,10 @@ const Checkout = () => {
       amount: rzp.amount,
       currency: rzp.currency,
       order_id: rzp.orderId,
-      name: "FoodVerse",
+      name: "FoodJunction",
       description: "Food order",
       prefill: { name: `${address.firstName} ${address.lastName}`, email: address.email, contact: address.phone },
-      theme: { color: "#e23744" },
+      theme: { color: "#0f4c3a" },
       handler: async (response) => {
         try {
           await api.post("/api/order/verify", { orderId, ...response });

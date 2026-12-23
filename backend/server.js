@@ -34,7 +34,7 @@ app.use(express.json({ limit: "1mb" }));
 
 app.use("/images", express.static(path.join(__dirname, "uploads")));
 
-app.get("/", (req, res) => res.json({ status: "FoodVerse API running 🍔" }));
+app.get("/", (req, res) => res.json({ status: "FoodJunction API running 🍔" }));
 app.use("/api/user", userRouter);
 app.use("/api/food", foodRouter);
 app.use("/api/cart", cartRouter);

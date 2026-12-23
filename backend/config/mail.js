@@ -12,7 +12,7 @@ const transporter =
 export const sendMail = async ({ to, subject, html }) => {
     if (!transporter || !to) return;
     try {
-        await transporter.sendMail({ from: `"FoodVerse" <${process.env.EMAIL_USER}>`, to, subject, html });
+        await transporter.sendMail({ from: `"FoodJunction" <${process.env.EMAIL_USER}>`, to, subject, html });
     } catch (error) {
         console.error("Email failed:", error.message);
     }

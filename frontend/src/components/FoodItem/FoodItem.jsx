@@ -13,20 +13,20 @@ const FoodItem = ({ item }) => {
   const qty = cartItems[item._id] || 0;
 
   return (
-    <article className={`flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-100 transition hover:shadow-lg ${!item.inStock ? "opacity-70" : ""}`}>
+    <article className={`flex flex-col overflow-hidden rounded-3xl bg-white p-2 ring-1 ring-brand/10 transition hover:ring-2 hover:ring-brand ${!item.inStock ? "opacity-70" : ""}`}>
       <div className="relative">
         <img
           src={imgSrc(item.image)}
           alt={item.name}
           loading="lazy"
           onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = FALLBACK_IMAGE; }}
-          className={`h-44 w-full object-cover ${!item.inStock ? "grayscale" : ""}`}
+          className={`h-44 w-full rounded-2xl object-cover ${!item.inStock ? "grayscale" : ""}`}
         />
         <span className="absolute bottom-2 left-2 rounded-md bg-green-600 px-1.5 py-0.5 text-xs font-bold text-white">
           {item.rating?.toFixed(1)} ★
         </span>
         {!item.inStock && (
-          <span className="absolute inset-0 grid place-items-center bg-black/40 text-sm font-bold uppercase tracking-wider text-white">
+          <span className="absolute inset-0 grid place-items-center rounded-2xl bg-black/40 text-sm font-bold uppercase tracking-wider text-white">
             Sold out
           </span>
         )}
@@ -47,12 +47,12 @@ const FoodItem = ({ item }) => {
           ) : qty === 0 ? (
             <button
               onClick={() => addToCart(item._id)}
-              className="rounded-lg border border-brand bg-brand-soft px-6 py-1.5 text-sm font-bold text-brand transition hover:bg-brand hover:text-white active:scale-95"
+              className="rounded-full bg-accent px-6 py-2 text-sm font-bold text-ink transition hover:bg-brand hover:text-white active:scale-95"
             >
-              ADD
+              Add
             </button>
           ) : (
-            <div className="flex items-center rounded-lg bg-brand text-white">
+            <div className="flex items-center rounded-full bg-brand text-white">
               <button onClick={() => removeFromCart(item._id)} className="px-3 py-1.5 text-lg font-bold" aria-label="Remove one">−</button>
               <span className="min-w-5 text-center text-sm font-bold">{qty}</span>
               <button onClick={() => addToCart(item._id)} className="px-3 py-1.5 text-lg font-bold" aria-label="Add one">+</button>
