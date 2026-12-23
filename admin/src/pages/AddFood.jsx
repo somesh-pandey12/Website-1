@@ -10,7 +10,7 @@ const AddFood = () => {
   const navigate = useNavigate();
   const [image, setImage] = useState(null);
   const [busy, setBusy] = useState(false);
-  const [data, setData] = useState({ name: "", description: "", price: "", category: "Burger", isVeg: "true" });
+  const [data, setData] = useState({ name: "", description: "", price: "", category: "Burger", restaurant: "", isVeg: "true" });
 
   // preview the chosen photo and free memory afterwards
   const preview = useMemo(() => (image ? URL.createObjectURL(image) : ""), [image]);
@@ -50,6 +50,9 @@ const AddFood = () => {
 
         <label>Name</label>
         <input name="name" required value={data.name} onChange={onChange} placeholder="e.g. Paneer Butter Masala" />
+
+        <label>Restaurant</label>
+        <input name="restaurant" required value={data.restaurant} onChange={onChange} placeholder="e.g. Pizza Point" />
 
         <label>Description</label>
         <textarea name="description" required rows={3} value={data.description} onChange={onChange} placeholder="Short, tasty description" />

@@ -14,6 +14,7 @@ const foodSchema = new mongoose.Schema(
         category: { type: String, required: true, enum: CATEGORIES },
         isVeg: { type: Boolean, default: true },
         inStock: { type: Boolean, default: true },
+        restaurant: { type: String, default: "", trim: true },
         rating: { type: Number, default: 4.2, min: 1, max: 5 }
     },
     { timestamps: true }

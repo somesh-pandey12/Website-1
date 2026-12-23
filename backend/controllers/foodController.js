@@ -6,13 +6,14 @@ export const addFood = async (req, res) => {
     try {
         if (!req.file) return res.status(400).json({ success: false, message: "Food image is required" });
 
-        const { name, description, price, category, isVeg } = req.body;
+        const { name, description, price, category, isVeg, restaurant } = req.body;
 
         await foodModel.create({
             name,
             description,
             price: Number(price),
             category,
+            restaurant,
             isVeg: isVeg !== "false",
             image: req.file.filename
         });

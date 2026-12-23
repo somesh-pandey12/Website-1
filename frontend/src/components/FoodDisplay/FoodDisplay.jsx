@@ -38,19 +38,31 @@ const FoodDisplay = ({ category }) => {
   const [topRated, setTopRated] = useState(false);
   const [sort, setSort] = useState("relevance");
 
+  const [restaurant, setRestaurant] = useState("");
+  const restaurants = [...new Set(food_list.map((f) => f.restaurant).filter(Boolean))].sort();
+
   const list = useMemo(() => {
     const q = search.trim().toLowerCase();
     return food_list
       .filter((f) => category === "All" || f.category === category)
+      .filter((f) => !restaurant || f.restaurant === restaurant)
       .filter((f) => !vegOnly || f.isVeg)
       .filter((f) => !topRated || f.rating >= 4)
-      .filter((f) => !q || f.name.toLowerCase().includes(q) || f.description.toLowerCase().includes(q))
+      .filter((f) => !q || f.name.toLowerCase().includes(q) || f.description.toLowerCase().includes(q) || f.restaurant?.toLowerCase().includes(q))
       .sort(SORTS[sort]);
-  }, [food_list, category, search, vegOnly, topRated, sort]);
+  }, [food_list, category, search, vegOnly, topRated, sort, restaurant]);
 
   return (
     <section id="food-display" className="mt-10">
       <h2 className="mb-4 text-xl font-bold">{category === "All" ? "Order online" : category}</h2>
+
+      {restaurants.length > 0 && (
+        <div className="no-scrollbar mb-4 flex gap-2 overflow-x-auto p-1">
+          {restaurants.map((r) => (
+            <Chip key={r} active={restaurant === r} onClick={() => setRestaurant(restaurant === r ? "" : r)}>{r}</Chip>
+          ))}
+        </div>
+      )}
 
       <div className="mb-6 space-y-3">
         <input

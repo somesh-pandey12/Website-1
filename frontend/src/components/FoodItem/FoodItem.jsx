@@ -37,6 +37,7 @@ const FoodItem = ({ item }) => {
           <VegMark isVeg={item.isVeg} />
           <h3 className="line-clamp-1 font-semibold">{item.name}</h3>
         </div>
+        {item.restaurant && <p className="mt-1 text-xs font-semibold text-brand">{item.restaurant}</p>}
         <p className="mt-1 line-clamp-2 flex-1 text-sm text-gray-500">{item.description}</p>
 
         <div className="mt-4 flex items-center justify-between">
